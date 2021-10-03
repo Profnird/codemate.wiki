@@ -1,1 +1,1 @@
-nirdteq (c) 2021 
+(c)2021 nirdteq  
